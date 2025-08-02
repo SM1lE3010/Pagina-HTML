@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="Dev.ico" type="image/x-icon" />
+  <title>Proyecto HTML DH</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Propósito: Página personal de presentación profesional.
+       Público objetivo: Docentes y personas interesadas en mi perfil como estudiante. -->
+
+  <!-- Fuentes e íconos externos -->
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Share+Tech+Mono&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Cabecera principal del sitio -->
+  <header>
+    <a href="#" class="logo">TOMAS CUERVO</a>
+
+    <!-- Menú accesible sin JavaScript -->
+    <input type="checkbox" name="checkbox" id="menu-toggle" />
+    <label for="menu-toggle" class="menu-icon-action">
+      <div class="bx bx-menu" id="menu-icon"></div>
+    </label>
+
+    <!-- Navegación principal con anclas a secciones -->
+    <nav>
+      <ul class="navlist">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal de la página -->
+  <main>
+    <!-- Sección de presentación personal -->
+    <section id="home">
+      <div class="hero-text">
+        <h5>Full Stack Developer en progreso</h5>
+        <h4>Estudiante de la Universidad Manuela Beltran</h4>
+        <h1>Tomas Cuervo Plata</h1>
+
+        <!-- Imagen con texto alternativo para accesibilidad -->
+        <div class="hero-img">
+          <img src="imagenes/fotome2.png" alt="Foto de Tomas Cuervo Plata" width="200" />
+        </div>
+
+        <p>
+          Mi nombre es Tomás Cuervo Plata y tengo 20 años. <br />
+          Estudiante de Ingeniería de Software, y apasionado por la programación. <br />
+        </p>
+      </div>
+    </section>
+
+    <!-- Sección de biografía y hobbies -->
+    <section id="about">
+      <h2>Sobre mí</h2>
+      <p>
+        Soy una persona muy extrovertida que siempre busca algo que hacer, por ello me he interesado mucho en la
+        tecnología y trabajar con ella. <br />
+        Actualmente estudio en la Universidad Manuela Beltrán y también hago un curso Full Stack con certificado. <br />
+        Me encanta el deporte y practico muchas cosas en mi tiempo libre.
+      </p>
+
+      <h2>Hobbies</h2>
+      <ul>
+        <li>Desarrollo web</li>
+        <li>Videojuegos</li>
+        <li>Deporte</li>
+        <li>Viajar</li>
+        <li>Dibujar</li>
+      </ul>
+    </section>
+
+    <!-- Sección de contacto -->
+    <section id="contact">
+      <h2>Contacto</h2>
+      <p>
+        Pueden contactarse conmigo por medio de las siguientes redes sociales: <br />
+      </p>
+
+      <!-- Íconos sociales con atributos aria-label para accesibilidad -->
+      <div class="icons">
+        <a href="https://www.instagram.com/cuerv0tomas/?next=%2F" aria-label="Instagram">
+          <i class="ri-instagram-line"></i>
+        </a>
+        <a href="https://www.facebook.com/tomas.alcantar.58/?locale=es_LA" aria-label="Facebook">
+          <i class="ri-facebook-circle-line"></i>
+        </a>
+        <a href="mailto:tomascuervo.p@academia.umb.edu.co" aria-label="Email">
+          <i class="ri-mail-line"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página del sitio -->
+  <footer>
+    <p>&copy; 2025 Tomas Cuervo Plata. Todos los derechos reservados.</p>
+  </footer>
+</body>
+
+</html>
